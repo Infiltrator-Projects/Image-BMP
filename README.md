@@ -14,6 +14,8 @@ Writes 32-bit BGRA bitmaps with a bottom-up BITMAPV4HEADER and explicit alpha ma
 
 The portable Debian package and native installer each install only `/System/Resources/DataTypes/Images/image-bmp.so`. Run the released installer with `--help` for build options. Press F5 in Image Viewer's Open dialog after installation.
 
-Run `make check` with GCC or Clang on Linux amd64. Checks cover real files, palette and run handling, bit masks, row order, damaged input, cancellation, thumbnail output and ELF dependencies. The release workflow also tests both package profiles through the published Image Viewer and FileRequester. The coastline fixture is a BMP conversion of this project's Image-PNG test scene. Test images stay in the source tree.
+Run `make check` with GCC or Clang on Linux amd64. Checks cover real files, palette and run handling, bit masks, row order, damaged input, cancellation, thumbnail output and ELF dependencies. The coastline fixture is a BMP conversion of this project's Image-PNG test scene. Test images stay in the source tree.
 
 Licensed under GPL-3.0-or-later. See LICENSE.
+
+The release uses local image fixtures to verify decoding and package contents. The native installer reports missing build tools without installing other packages.
