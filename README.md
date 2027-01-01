@@ -19,3 +19,5 @@ Run `make check` with GCC or Clang on Linux amd64. Checks cover real files, pale
 Licensed under GPL-3.0-or-later. See LICENSE.
 
 The release uses local image fixtures to verify decoding and package contents. The native installer reports missing build tools without installing other packages.
+
+The package and provider ID are both `image-bmp`. Both installers put `image-bmp.so` in the existing Images directory.
