@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Image-BMP $version" \
-        --notes 'Adds Image v1 saving. Bitmap images with palettes, bitfields, transparency and RLE4/RLE8. Both installers place sample-image-bmp.so in /System/Resources/DataTypes/Images.'
+        --notes 'Both installers put image-bmp.so in /System/Resources/DataTypes/Images. The provider ID is image-bmp. The supported image formats are unchanged.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest

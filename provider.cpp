@@ -101,7 +101,7 @@ constexpr InfiltratrImageProviderV1 make_table() {
     InfiltratrImageProviderV1 api{};
     api.struct_size = sizeof api;
     api.abi_version = INFILTRATR_IMAGE_PROVIDER_ABI;
-    api.id = "sample-image-bmp";
+    api.id = "image-bmp";
     api.name = "BMP";
     api.extensions = "bmp";
     api.probe = probe;
